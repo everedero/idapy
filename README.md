@@ -33,6 +33,15 @@ during 2 seconds.
 
 More customizations options are available through the command line.
 
+## References
+
+- [IoST Index Ida Wave](https://iostindex.com/devices/lelo/ida%20wave/)
+- [Protocol notes (Ida Wave pairing)](https://buttplug.io/stpihkal/protocols/lelo/)
+- Another implementation (Ida Wave uses the Harmony protocol: continuous vibrate + rotate only, no saved key):
+  [`yml`](https://github.com/buttplugio/buttplug/blob/master/crates/buttplug_server_device_config/device-config/protocols/lelo-harmony.yml),
+  [`rs`](https://github.com/buttplugio/buttplug/blob/master/crates/buttplug_server/src/device/protocol_impl/lelo_harmony.rs)
+- [F1S V2 SDK spec](https://github.com/LELO-Devs/F1S-SDK/blob/master/F1S-V2-SPEC.md) (same button-press security handshake)
+
 ## Side note
 
 If you are the original manufacturer, please know that I am still mad that you made an open API,
