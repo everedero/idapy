@@ -1,0 +1,5 @@
+duration;vibration mode;movement mode;power;min power coeff;max power coeff;first period time (ms);second period time (ms)
+3;continuous;off;1;0;100;;
+4;triangle;continuous;1;15;100;2000;2000
+4;square;rampup;10;0;100;2000;1000
+;rampdown;continuous;5;;;;

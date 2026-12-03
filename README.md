@@ -33,6 +33,19 @@ during 2 seconds.
 
 More customizations options are available through the command line.
 
+## Programs
+
+A sequence of steps can be written as a semicolon-separated CSV and played on one connection.
+
+```
+python3 run_program.py sample_program.csv
+```
+
+## Side note
+
+If you are the original manufacturer, please know that I am still mad that you made an open API,
+nerd customizable device FOR MEN and never made an equivalent for women.
+
 ## References
 
 - [IoST Index Ida Wave](https://iostindex.com/devices/lelo/ida%20wave/)
@@ -42,7 +55,3 @@ More customizations options are available through the command line.
   [`rs`](https://github.com/buttplugio/buttplug/blob/master/crates/buttplug_server/src/device/protocol_impl/lelo_harmony.rs)
 - [F1S V2 SDK spec](https://github.com/LELO-Devs/F1S-SDK/blob/master/F1S-V2-SPEC.md) (same button-press security handshake)
 
-## Side note
-
-If you are the original manufacturer, please know that I am still mad that you made an open API,
-nerd customizable device FOR MEN and never made an equivalent for women.
